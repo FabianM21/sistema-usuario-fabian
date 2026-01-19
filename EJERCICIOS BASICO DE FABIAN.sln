@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31321.278
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EJERCICIOS BASICO DE FABIAN", "EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN.csproj", "{78E15C6B-9FC3-403C-99D6-6415D43621DF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EjercicioObj", "EjercicioObj\EjercicioObj.csproj", "{5D274D06-4B6B-496B-BB2B-ADBBC7404411}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{78E15C6B-9FC3-403C-99D6-6415D43621DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78E15C6B-9FC3-403C-99D6-6415D43621DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78E15C6B-9FC3-403C-99D6-6415D43621DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78E15C6B-9FC3-403C-99D6-6415D43621DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D274D06-4B6B-496B-BB2B-ADBBC7404411}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D274D06-4B6B-496B-BB2B-ADBBC7404411}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D274D06-4B6B-496B-BB2B-ADBBC7404411}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D274D06-4B6B-496B-BB2B-ADBBC7404411}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F06CCFDB-F824-4690-8271-7F5E51EB128A}
+	EndGlobalSection
+EndGlobal

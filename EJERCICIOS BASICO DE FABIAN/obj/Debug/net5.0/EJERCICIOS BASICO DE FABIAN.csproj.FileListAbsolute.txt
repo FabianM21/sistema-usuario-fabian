@@ -1,0 +1,26 @@
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.csproj.AssemblyReference.cache
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.csproj.ResolveComReference.cache
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.AssemblyInfoInputs.cache
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.AssemblyInfo.cs
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.csproj.CoreCompileInputs.cache
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.exe
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.deps.json
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.runtimeconfig.json
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.runtimeconfig.dev.json
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\ref\EJERCICIOS BASICO DE FABIAN.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.pdb
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\System.Data.SqlClient.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\runtimes\win-arm64\native\sni.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\runtimes\win-x64\native\sni.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\runtimes\win-x86\native\sni.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EjercicioObj.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\bin\Debug\net5.0\EjercicioObj.pdb
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.csproj.CopyComplete
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\ref\EJERCICIOS BASICO DE FABIAN.dll
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.pdb
+C:\Users\fabian.mantilla\source\repos\EJERCICIOS BASICO DE FABIAN\EJERCICIOS BASICO DE FABIAN\obj\Debug\net5.0\EJERCICIOS BASICO DE FABIAN.genruntimeconfig.cache
